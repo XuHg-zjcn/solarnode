@@ -7329,7 +7329,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
+		(property "Footprint" ""
 			(at 39.37 140.97 0)
 			(effects
 				(font
@@ -8529,7 +8529,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProjectLibrary:NetTie-2_VIA_Pad0.6_0.3mm"
+		(property "Footprint" ""
 			(at 96.52 140.97 0)
 			(effects
 				(font

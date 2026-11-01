@@ -8972,16 +8972,6 @@
 		)
 		(uuid "83567cc5-d4c1-41c0-801d-490274dd3104")
 	)
-	(label "485+"
-		(at 241.3 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "85947746-cabb-4f12-a11c-982a4ff9a4dd")
-	)
 	(label "SDA"
 		(at 119.38 135.89 180)
 		(effects
@@ -9011,16 +9001,6 @@
 			(justify right bottom)
 		)
 		(uuid "99b761ab-9788-458c-a849-c69baa18a1cf")
-	)
-	(label "485-"
-		(at 241.3 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a428fc49-ec3d-414e-baa0-0cae073b9823")
 	)
 	(label "SPK"
 		(at 176.53 147.32 180)
@@ -9196,6 +9176,17 @@
 		)
 		(uuid "395d770e-6a10-435e-a470-09f20a291a14")
 	)
+	(hierarchical_label "485-"
+		(shape bidirectional)
+		(at 241.3 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5d9b7d7d-a773-4b07-8e7a-dfc9c4c93a2d")
+	)
 	(hierarchical_label "Driver_1L"
 		(shape output)
 		(at 54.61 148.59 180)
@@ -9250,6 +9241,17 @@
 			(justify left)
 		)
 		(uuid "abb538f9-a751-4e05-be8a-8c0fa684f191")
+	)
+	(hierarchical_label "485+"
+		(shape bidirectional)
+		(at 241.3 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c8a2e953-8d71-45af-8c06-63aa16e831ab")
 	)
 	(hierarchical_label "Driver_2H"
 		(shape output)

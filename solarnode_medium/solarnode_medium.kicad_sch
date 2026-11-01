@@ -834,6 +834,16 @@
 	)
 	(wire
 		(pts
+			(xy 170.18 135.89) (xy 172.72 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b929e1c-cf4d-4680-9b21-bc7389c83e65")
+	)
+	(wire
+		(pts
 			(xy 36.83 78.74) (xy 38.1 78.74)
 		)
 		(stroke
@@ -841,6 +851,16 @@
 			(type default)
 		)
 		(uuid "1deb5aba-6df0-430e-a196-16da066874e9")
+	)
+	(wire
+		(pts
+			(xy 170.18 133.35) (xy 172.72 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d655985-7528-481a-8457-bf79189a6185")
 	)
 	(wire
 		(pts
@@ -1123,7 +1143,7 @@
 		(uuid "0f8ee928-9948-4c2c-9a81-c9a578138e0a")
 	)
 	(label "485-"
-		(at 33.02 57.15 0)
+		(at 33.02 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1173,7 +1193,7 @@
 		(uuid "7bfa7c9a-9008-40d1-94ab-80a5f6cef68c")
 	)
 	(label "485+"
-		(at 33.02 54.61 0)
+		(at 33.02 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1181,6 +1201,16 @@
 			(justify left bottom)
 		)
 		(uuid "8de26db6-2b88-446c-9131-940b878634ce")
+	)
+	(label "485+"
+		(at 172.72 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8eaa6184-1a6c-41ef-a9ba-92b0d18c790c")
 	)
 	(label "BUS-"
 		(at 33.02 49.53 0)
@@ -1211,6 +1241,16 @@
 			(justify left bottom)
 		)
 		(uuid "bcca0384-3429-4632-a9bb-3ef4fed9c630")
+	)
+	(label "485-"
+		(at 172.72 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c38340ec-0fad-4a08-bb4a-3dc75c982ed6")
 	)
 	(label "SLR+"
 		(at 33.02 44.45 0)
@@ -1828,6 +1868,26 @@
 				(justify right)
 			)
 			(uuid "e9e5f555-90a3-4c95-be91-4d8fea333fe4")
+		)
+		(pin "485+" bidirectional
+			(at 170.18 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "267ce7b7-4af0-4df4-b05c-f5558f374401")
+		)
+		(pin "485-" bidirectional
+			(at 170.18 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ccb672d4-fa10-46cc-bc31-7cecbe136dc9")
 		)
 		(instances
 			(project "solarnode_medium"
