@@ -59,7 +59,8 @@
         }
       ],
       "drc_exclusions": [
-        "tracks_crossing|96620000|56850000|8b3bbc2d-6207-4b79-91cd-b7c807eeee5c|2d2ae24a-c51a-4b18-b64c-ad1501c5f15e"
+        "shorting_items|84300000|56800000|aa75a0c1-a3ca-4caa-b212-18eb8602f021|22edbdaa-5246-43ea-b8da-37dc1d8b204b",
+        "tracks_crossing|96620000|56850000|2d2ae24a-c51a-4b18-b64c-ad1501c5f15e|8b3bbc2d-6207-4b79-91cd-b7c807eeee5c"
       ],
       "meta": {
         "version": 2
