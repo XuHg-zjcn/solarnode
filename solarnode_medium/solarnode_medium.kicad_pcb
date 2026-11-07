@@ -39690,16 +39690,274 @@
 			)
 		)
 	)
-	(gr_rect
-		(start 69.7 44.8)
-		(end 146.7 124.8)
+	(gr_circle
+		(center 73.3 48.4)
+		(end 74.9 48.4)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(fill none)
 		(layer "Edge.Cuts")
-		(uuid "4a0ca79e-ab18-45c0-9c8b-1028b1bc1bd4")
+		(uuid "0aacc3a3-0c3b-4f2f-bd94-3c42c78953df")
+	)
+	(gr_arc
+		(start 144.7 44.8)
+		(mid 146.114214 45.385786)
+		(end 146.7 46.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0d0b62da-32a8-4d51-864f-abdebd726cf7")
+	)
+	(gr_line
+		(start 146.7 46.8)
+		(end 146.7 122.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1dc6d7f8-70c5-4f5d-865e-f69cdc5f8f40")
+	)
+	(gr_circle
+		(center 134.23 108.14)
+		(end 135.83 108.14)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "Edge.Cuts")
+		(uuid "52a964f0-3444-4742-b44d-a967d1df6b90")
+	)
+	(gr_circle
+		(center 143.1 48.4)
+		(end 144.7 48.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill none)
+		(layer "Edge.Cuts")
+		(uuid "629afccb-65c2-40f8-ac73-597db53fd22c")
+	)
+	(gr_arc
+		(start 69.7 46.8)
+		(mid 70.285786 45.385786)
+		(end 71.7 44.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6a8e8038-1878-48f6-acc9-844278e670dd")
+	)
+	(gr_line
+		(start 69.7 122.8)
+		(end 69.7 46.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "89bfb211-21b1-4d84-a9c2-ed760f96e5d8")
+	)
+	(gr_arc
+		(start 146.7 122.8)
+		(mid 146.114214 124.214214)
+		(end 144.7 124.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8ba961f7-05fb-49ea-8f29-a5a7796f3019")
+	)
+	(gr_line
+		(start 144.7 124.8)
+		(end 71.7 124.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ccd6d911-385d-4b96-b5d4-f897f44ae391")
+	)
+	(gr_line
+		(start 71.7 44.8)
+		(end 144.7 44.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ce7275c4-c36e-4acf-b8cc-07d51ed1db2f")
+	)
+	(gr_arc
+		(start 71.7 124.8)
+		(mid 70.285786 124.214214)
+		(end 69.7 122.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d8a404f2-4b23-4004-b3d4-6ee3c68809ed")
+	)
+	(gr_text "485+ 485-  BUS+ BUS- SLR- SLR+"
+		(at 111.67 52.82 0)
+		(layer "B.SilkS")
+		(uuid "01303d94-eaac-43fb-a48f-24d237e82187")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "3V3\n\nGND\n\nSCL\n\nSDA"
+		(at 144.24 119.01 0)
+		(layer "B.SilkS")
+		(uuid "0c3c85c3-cdca-465f-b62a-182911a1fa23")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.1)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "BAT 3.2V"
+		(at 73.93 123.24 0)
+		(layer "B.SilkS")
+		(uuid "714a817f-c8f8-4764-aeee-116e817d60da")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "DET LINE"
+		(at 106.19 122.91 0)
+		(layer "B.SilkS")
+		(uuid "92c25fde-06fe-448f-8240-f6bf5c583e1f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "solarnode_medium Photovoltaic controll\nyyyy.mm.dd v1.1-gxxxxxxx\n\nCopyright (C) 2026 Xu Ruijun\nLicense under CERN-OHL-S v2"
+		(at 123.19 100.86 0)
+		(layer "B.SilkS")
+		(uuid "96d4ea2d-7fc5-4f0c-9f46-debcfb83042f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "source files:\nhttps://github.com/XuHg-zjcn/solarnode"
+		(at 124.08 109.66 0)
+		(layer "B.SilkS")
+		(uuid "b0c914f0-9484-4a11-86b6-71ba4521f487")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(gr_text "SLR/BUS:\n60V/10Amax"
+		(at 76.79 56.6 0)
+		(layer "B.SilkS")
+		(uuid "f2728af8-6b6b-4402-a60b-357f1dd7c645")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "485- 485+"
+		(at 103.93 54.03 0)
+		(layer "F.SilkS")
+		(uuid "0f89d2f3-d2cd-44ba-bbc3-726b322d9d95")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "DET LINE"
+		(at 106.19 122.91 0)
+		(layer "F.SilkS")
+		(uuid "15336c34-4054-4cf5-94c8-06706a432719")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "SLR+ SLR- BUS- BUS+"
+		(at 81.64 53.83 0)
+		(layer "F.SilkS")
+		(uuid "17fc59d1-c9d6-4ae3-8774-e7172d1364c6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "SLR/BUS:\n60V/10Amax"
+		(at 76.79 56.6 0)
+		(layer "F.SilkS")
+		(uuid "3958433e-b018-4204-8b39-fb2613b14577")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "BAT 3.2V"
+		(at 73.93 123.24 0)
+		(layer "F.SilkS")
+		(uuid "935da1c2-f2a1-445f-bee5-f75d0033e699")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(gr_text "3V3\n\nGND\n\nSCL\n\nSDA"
+		(at 144.24 119.01 0)
+		(layer "F.SilkS")
+		(uuid "b7f0640c-17d7-4fbb-a1c2-ca3041039176")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.1)
+			)
+		)
 	)
 	(segment
 		(start 101.7 100.8)

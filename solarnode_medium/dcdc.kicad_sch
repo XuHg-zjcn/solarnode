@@ -4266,6 +4266,16 @@
 		)
 		(uuid "83c57a63-02da-423b-a4ba-83f533795b03")
 	)
+	(text "TODO:此处需修改MOS管等元器件型号"
+		(exclude_from_sim no)
+		(at 70.104 106.172 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cbd41987-b978-4455-854e-b825e5d7c1ef")
+	)
 	(label "MOS3_G"
 		(at 69.85 132.08 270)
 		(effects

@@ -1376,7 +1376,7 @@
 				)
 			)
 		)
-		(property "Value" "2A"
+		(property "Value" "10A"
 			(at 36.83 49.5878 90)
 			(effects
 				(font
