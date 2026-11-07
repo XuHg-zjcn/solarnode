@@ -6384,6 +6384,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 97.79) (xy 91.44 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "006bb76f-fd29-491d-8688-58b2ca14df2c")
+	)
+	(wire
+		(pts
 			(xy 248.92 139.7) (xy 256.54 139.7)
 		)
 		(stroke
@@ -7904,6 +7914,16 @@
 	)
 	(wire
 		(pts
+			(xy 92.71 118.11) (xy 91.44 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9219f4e7-e768-44b4-912f-63faa2ffdb73")
+	)
+	(wire
+		(pts
 			(xy 187.96 68.58) (xy 190.5 68.58)
 		)
 		(stroke
@@ -7981,6 +8001,16 @@
 			(type default)
 		)
 		(uuid "9b962159-b778-4078-8814-8fab89043b54")
+	)
+	(wire
+		(pts
+			(xy 91.44 120.65) (xy 92.71 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9bbd1ae6-bae8-4b02-b7f7-6fa0d08b09ab")
 	)
 	(wire
 		(pts
@@ -9176,6 +9206,17 @@
 		)
 		(uuid "395d770e-6a10-435e-a470-09f20a291a14")
 	)
+	(hierarchical_label "Vbat_Samp_~{EN}"
+		(shape output)
+		(at 92.71 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "544eda18-f289-4cf8-8089-34796770bf5b")
+	)
 	(hierarchical_label "485-"
 		(shape bidirectional)
 		(at 241.3 73.66 0)
@@ -9197,6 +9238,17 @@
 			(justify right)
 		)
 		(uuid "7a66c4b5-b54c-4a4e-88ca-9c6089040b1e")
+	)
+	(hierarchical_label "ADC_Vbat"
+		(shape input)
+		(at 92.71 97.79 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85d82365-105e-4add-aeb3-28e8e425614b")
 	)
 	(hierarchical_label "Driver_1H"
 		(shape output)
@@ -9241,6 +9293,17 @@
 			(justify left)
 		)
 		(uuid "abb538f9-a751-4e05-be8a-8c0fa684f191")
+	)
+	(hierarchical_label "TP4056_EN"
+		(shape output)
+		(at 92.71 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c5f7b021-78de-49ff-9f49-1c76f36d6309")
 	)
 	(hierarchical_label "485+"
 		(shape bidirectional)

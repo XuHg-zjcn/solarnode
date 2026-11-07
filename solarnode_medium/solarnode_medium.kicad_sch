@@ -834,6 +834,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 135.89) (xy 85.09 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18f639b9-72d1-4740-a89e-11fb7b9d4143")
+	)
+	(wire
+		(pts
 			(xy 170.18 135.89) (xy 172.72 135.89)
 		)
 		(stroke
@@ -951,6 +961,26 @@
 			(type default)
 		)
 		(uuid "6e9fcc38-4dbd-4249-9058-6dd9353d92b5")
+	)
+	(wire
+		(pts
+			(xy 85.09 133.35) (xy 104.14 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "722f33ba-40c1-4503-8d14-1a25f6900c86")
+	)
+	(wire
+		(pts
+			(xy 104.14 130.81) (xy 85.09 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86ac0f28-fa99-455c-becf-76e7ac6842b5")
 	)
 	(wire
 		(pts
@@ -1889,6 +1919,36 @@
 			)
 			(uuid "ccb672d4-fa10-46cc-bc31-7cecbe136dc9")
 		)
+		(pin "Vbat_Samp_~{EN}" output
+			(at 104.14 133.35 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "d61aa6e2-efbe-4306-a6fa-23827d8da61e")
+		)
+		(pin "ADC_Vbat" input
+			(at 104.14 135.89 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "b93da237-a214-496c-a7ff-c83ac6b5ab57")
+		)
+		(pin "TP4056_EN" output
+			(at 104.14 130.81 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "7787bc8d-4752-47a9-9179-70131250819a")
+		)
 		(instances
 			(project "solarnode_medium"
 				(path "/02bd9ea1-7d62-409c-9b7f-8139c011cbf3"
@@ -2094,6 +2154,36 @@
 				(justify right)
 			)
 			(uuid "eb84f610-e9b9-4852-baa3-084335b5404f")
+		)
+		(pin "ADC_Vbat" output
+			(at 85.09 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "234a53a7-56b5-4e14-9aab-ad048f736dc0")
+		)
+		(pin "TP4056_EN" input
+			(at 85.09 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "72b0a446-b45b-43f0-ae44-6c9a544cf181")
+		)
+		(pin "Vbat_Samp_~{EN}" input
+			(at 85.09 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "cf6c6e14-89df-4de0-95bf-8300fa3d4426")
 		)
 		(instances
 			(project "solarnode_medium"
