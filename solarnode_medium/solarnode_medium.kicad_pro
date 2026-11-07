@@ -59,7 +59,7 @@
         }
       ],
       "drc_exclusions": [
-        "shorting_items|84300000|56800000|aa75a0c1-a3ca-4caa-b212-18eb8602f021|22edbdaa-5246-43ea-b8da-37dc1d8b204b",
+        "shorting_items|84300000|56800000|22edbdaa-5246-43ea-b8da-37dc1d8b204b|aa75a0c1-a3ca-4caa-b212-18eb8602f021",
         "tracks_crossing|96620000|56850000|2d2ae24a-c51a-4b18-b64c-ad1501c5f15e|8b3bbc2d-6207-4b79-91cd-b7c807eeee5c"
       ],
       "meta": {
@@ -473,6 +473,23 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HV",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -480,7 +497,36 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "HV",
+        "pattern": "/SLR+"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/BUS+"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "*/?B_mid"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "VINP"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D12-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(D3-K)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(J1-Pin_4)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
