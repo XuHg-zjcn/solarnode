@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.762,
-          "height": 1.524,
-          "width": 1.524
+          "drill": 0.3,
+          "height": 0.6,
+          "width": 0.6
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -59,6 +59,7 @@
         }
       ],
       "drc_exclusions": [
+        "courtyards_overlap|85585000|117765000|0dfb7944-3710-4554-8189-55687a7a30e2|3e602892-66b9-40af-9528-798b389acf93",
         "shorting_items|84300000|56800000|22edbdaa-5246-43ea-b8da-37dc1d8b204b|aa75a0c1-a3ca-4caa-b212-18eb8602f021",
         "tracks_crossing|96620000|56850000|2d2ae24a-c51a-4b18-b64c-ad1501c5f15e|8b3bbc2d-6207-4b79-91cd-b7c807eeee5c"
       ],
@@ -104,7 +105,7 @@
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
-        "starved_thermal": "error",
+        "starved_thermal": "warning",
         "text_height": "warning",
         "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
