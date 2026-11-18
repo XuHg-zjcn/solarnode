@@ -9826,6 +9826,7 @@
 	(symbol
 		(lib_id "Device:L_Coupled_1243")
 		(at 182.88 71.12 0)
+		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9833,7 +9834,7 @@
 		(dnp no)
 		(uuid "2bbf7ea9-f7e1-4bbe-8ce3-9403980826f9")
 		(property "Reference" "L2"
-			(at 182.499 63.5 0)
+			(at 182.499 78.74 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9841,14 +9842,14 @@
 			)
 		)
 		(property "Value" "1000R"
-			(at 182.499 66.04 0)
+			(at 182.499 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_CommonModeChoke_Coilcraft_1812CAN"
+		(property "Footprint" "Inductor_SMD:L_CommonMode_Wurth_WE-CNSW-1206"
 			(at 182.88 71.12 0)
 			(effects
 				(font
