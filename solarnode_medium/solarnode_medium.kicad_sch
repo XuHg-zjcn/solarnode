@@ -1529,7 +1529,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 44.45) (xy 30.48 44.45)
+			(xy 43.18 44.45) (xy 40.64 44.45)
 		)
 		(stroke
 			(width 0)
@@ -1646,6 +1646,16 @@
 			(type default)
 		)
 		(uuid "b692809e-4de6-479b-ae92-7074c48b7106")
+	)
+	(wire
+		(pts
+			(xy 33.02 44.45) (xy 30.48 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6f9f612-9716-4572-8b3f-e84dae51f042")
 	)
 	(wire
 		(pts
@@ -1908,7 +1918,7 @@
 		(uuid "c38340ec-0fad-4a08-bb4a-3dc75c982ed6")
 	)
 	(label "SLR+"
-		(at 33.02 44.45 0)
+		(at 43.18 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2724,6 +2734,74 @@
 			(project ""
 				(path "/02bd9ea1-7d62-409c-9b7f-8139c011cbf3"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 36.83 44.45 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f1b36080-288f-4ae8-827e-f1201c1ebec9")
+		(property "Reference" "F6"
+			(at 36.83 39.5435 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10A"
+			(at 36.83 41.9678 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(at 36.83 46.228 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 36.83 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 36.83 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "4c46de52-fb8d-426f-ba5d-bcbb8cf1c4bd")
+		)
+		(pin "1"
+			(uuid "22ebb8f4-f969-44fd-8af5-0ceebb08617c")
+		)
+		(instances
+			(project "solarnode_medium"
+				(path "/02bd9ea1-7d62-409c-9b7f-8139c011cbf3"
+					(reference "F6")
 					(unit 1)
 				)
 			)

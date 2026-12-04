@@ -208,6 +208,7 @@
 	(net 126 "Net-(D24-K)")
 	(net 127 "Net-(J3-Pin_1)")
 	(net 128 "Net-(J3-Pin_2)")
+	(net 129 "Net-(J1-Pin_1)")
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
 		(uuid "01de09cd-44ef-476f-93f1-11fe403621a9")
@@ -9012,6 +9013,219 @@
 			(uuid "23230d2b-1a12-4858-81fb-29b470eb1ab4")
 		)
 		(model "${KICAD8_3DMODEL_DIR}/Fuse.3dshapes/Fuse_0603_1608Metric.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Fuse:Fuse_1206_3216Metric"
+		(layer "F.Cu")
+		(uuid "368b7c65-7da7-4f1d-9685-a6f3ce8b87d1")
+		(at 79.9 54.95 -90)
+		(descr "Fuse SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
+		(tags "fuse")
+		(property "Reference" "F6"
+			(at 0 1.75 90)
+			(layer "F.SilkS")
+			(uuid "d8400ceb-46da-43fc-b213-94aa1efdb69b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10A"
+			(at 0 1.82 90)
+			(layer "F.Fab")
+			(uuid "7fb78dec-03fe-4c2d-b2fd-500a76d68a0a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e643c5fb-13a3-4d96-bbd3-2392b33e83f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b682e967-e78f-4c35-ab47-1a09d03c617b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Fuse"
+			(at 0 0 -90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8ea1db7-bb98-4a82-a11d-d19bba6e8489")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "*Fuse*")
+		(path "/f1b36080-288f-4ae8-827e-f1201c1ebec9")
+		(sheetname "根目录")
+		(sheetfile "solarnode_medium.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -0.602064 0.91)
+			(end 0.602064 0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ca6ea24e-98ae-4306-8874-69b2f891df88")
+		)
+		(fp_line
+			(start -0.602064 -0.91)
+			(end 0.602064 -0.91)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6b68beb1-d32f-4f3e-b6d9-6fcb11252f41")
+		)
+		(fp_line
+			(start -2.28 1.12)
+			(end -2.28 -1.12)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "153c0c21-9c1d-4160-8013-7e4963d562a1")
+		)
+		(fp_line
+			(start 2.28 1.12)
+			(end -2.28 1.12)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9ba7f469-6eb0-46a7-88d7-63071e6dec12")
+		)
+		(fp_line
+			(start -2.28 -1.12)
+			(end 2.28 -1.12)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a5ea0fb2-7c03-493d-b567-114c14dbfcd3")
+		)
+		(fp_line
+			(start 2.28 -1.12)
+			(end 2.28 1.12)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "80455455-852c-4eb1-af30-c3c50ce3af97")
+		)
+		(fp_line
+			(start -1.6 0.8)
+			(end -1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "52950f65-1aad-4972-9d52-c5ca3561e4c6")
+		)
+		(fp_line
+			(start 1.6 0.8)
+			(end -1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "63013020-09a5-4df2-84eb-e9bb8d3e50a7")
+		)
+		(fp_line
+			(start -1.6 -0.8)
+			(end 1.6 -0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bbb4caea-a1e0-428a-974b-2004261cdf84")
+		)
+		(fp_line
+			(start 1.6 -0.8)
+			(end 1.6 0.8)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "51ea632e-4709-4a11-9c71-8d43178f1578")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "cf0cff21-54d3-44dd-bfcf-d1f17d8073dd")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -1.4 0 270)
+			(size 1.25 1.75)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0.2)
+			(net 129 "Net-(J1-Pin_1)")
+			(pintype "passive")
+			(uuid "898d1f05-dddb-4f86-8420-72be7e6b81b7")
+		)
+		(pad "2" smd roundrect
+			(at 1.4 0 270)
+			(size 1.25 1.75)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(roundrect_rratio 0.2)
+			(net 8 "/SLR+")
+			(pintype "passive")
+			(uuid "90851b9f-00f7-4be8-b686-cd63dbac2518")
+		)
+		(model "${KICAD8_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21978,7 +22192,7 @@
 				"In29.Cu" "In30.Cu"
 			)
 			(remove_unused_layers no)
-			(net 8 "/SLR+")
+			(net 129 "Net-(J1-Pin_1)")
 			(pinfunction "Pin_1")
 			(pintype "passive")
 			(uuid "49cb867b-1ab6-4bf8-92ad-f4ac1213947a")
@@ -35752,7 +35966,7 @@
 		(descr "Fuse SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "fuse")
 		(property "Reference" "F4"
-			(at 2.3 0 360)
+			(at 2.3 0 0)
 			(layer "B.SilkS")
 			(uuid "7308e592-3fb6-4603-b33f-fde2121d7cd9")
 			(effects
@@ -35764,7 +35978,7 @@
 			)
 		)
 		(property "Value" "20mA"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "f3d40580-6094-42bb-8d5e-da448ee321b5")
 			(effects
@@ -35923,7 +36137,7 @@
 			(uuid "f2812a8c-0f31-4222-ad40-f34d04021fde")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "70adb01b-4342-46f2-b13a-7900b11dd56c")
 			(effects
@@ -36559,7 +36773,7 @@
 		(descr "http://www.diodes.com/datasheets/ap02001.pdf p.144")
 		(tags "Diode SOD523")
 		(property "Reference" "D23"
-			(at 2.5 0 360)
+			(at 2.5 0 0)
 			(layer "B.SilkS")
 			(uuid "ce0a681a-92ba-4446-b5da-eaf9b0e3896d")
 			(effects
@@ -36571,7 +36785,7 @@
 			)
 		)
 		(property "Value" "ESD5Zxx"
-			(at 0 -1.4 360)
+			(at 0 -1.4 0)
 			(layer "B.Fab")
 			(uuid "5d84ba25-a9a5-4bd2-97d0-7ab1dd370873")
 			(effects
@@ -36800,7 +37014,7 @@
 			(uuid "65d38263-1053-44ce-b840-b449bd1b5737")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 1.3 360)
+			(at 0 1.3 0)
 			(layer "B.Fab")
 			(uuid "509b7638-27aa-408f-a2e4-6da500e1308e")
 			(effects
@@ -41382,7 +41596,7 @@
 		(descr "Fuse SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
 		(tags "fuse")
 		(property "Reference" "F5"
-			(at 2.4 0 360)
+			(at 2.4 0 0)
 			(layer "B.SilkS")
 			(uuid "a5503de8-5db5-4a63-8ea5-740d67538db5")
 			(effects
@@ -41394,7 +41608,7 @@
 			)
 		)
 		(property "Value" "20mA"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "B.Fab")
 			(uuid "f92a7034-63cd-4603-8049-ef6fa2d74cea")
 			(effects
@@ -41553,7 +41767,7 @@
 			(uuid "364acbc7-0476-4935-88fc-ffe1a1243075")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "B.Fab")
 			(uuid "b9b791d1-9b50-47cd-af60-f5d1ee77b5e2")
 			(effects
@@ -42857,7 +43071,7 @@
 		)
 	)
 	(gr_text "SLR/BUS:\n60V/10Amax"
-		(at 76.79 56.6 0)
+		(at 76.57 63.87 0)
 		(layer "B.SilkS")
 		(uuid "f2728af8-6b6b-4402-a60b-357f1dd7c645")
 		(effects
@@ -42904,7 +43118,7 @@
 		)
 	)
 	(gr_text "SLR/BUS:\n60V/10Amax"
-		(at 76.79 56.6 0)
+		(at 76.57 63.87 0)
 		(layer "F.SilkS")
 		(uuid "3958433e-b018-4204-8b39-fb2613b14577")
 		(effects
@@ -45694,28 +45908,12 @@
 		(uuid "fea8ff72-d935-474a-8486-dd50351616b7")
 	)
 	(segment
-		(start 79.9 68.0375)
-		(end 79.9 53.22)
-		(width 1.5)
-		(layer "F.Cu")
-		(net 8)
-		(uuid "0a18a028-fac9-43e0-b29f-a90993dc16db")
-	)
-	(segment
 		(start 85.08 69.1875)
 		(end 81.05 69.1875)
 		(width 1.5)
 		(layer "F.Cu")
 		(net 8)
 		(uuid "0b1deca1-e935-4dd1-886b-5f15aaa11b39")
-	)
-	(segment
-		(start 79.9 53.22)
-		(end 84.42 48.7)
-		(width 1.5)
-		(layer "F.Cu")
-		(net 8)
-		(uuid "29d81af7-05d1-4872-bc4e-0eef124abe04")
 	)
 	(segment
 		(start 85.1 69.1875)
@@ -45740,6 +45938,14 @@
 		(layer "F.Cu")
 		(net 8)
 		(uuid "52826049-d1dd-49de-8346-38ad981ade87")
+	)
+	(segment
+		(start 79.9 56.35)
+		(end 79.9 68.0375)
+		(width 1.5)
+		(layer "F.Cu")
+		(net 8)
+		(uuid "6eac2fd9-f0b8-4eaa-9301-7905e4197db0")
 	)
 	(segment
 		(start 81.05 69.1875)
@@ -51157,6 +51363,22 @@
 		(layer "B.Cu")
 		(net 128)
 		(uuid "eb9ba838-e047-4f5b-93e2-cba77ba16d35")
+	)
+	(segment
+		(start 79.9 53.22)
+		(end 84.42 48.7)
+		(width 1.5)
+		(layer "F.Cu")
+		(net 129)
+		(uuid "44870d64-e552-4f4a-8213-d96f1088c6ab")
+	)
+	(segment
+		(start 79.9 53.55)
+		(end 79.9 53.22)
+		(width 1.5)
+		(layer "F.Cu")
+		(net 129)
+		(uuid "9a2e1f49-d663-445e-baf7-70b39277d4f6")
 	)
 	(zone
 		(net 4)
