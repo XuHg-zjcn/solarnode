@@ -59,7 +59,7 @@
         }
       ],
       "drc_exclusions": [
-        "courtyards_overlap|85585000|117765000|0dfb7944-3710-4554-8189-55687a7a30e2|3e602892-66b9-40af-9528-798b389acf93",
+        "hole_clearance|84300000|56800000|22edbdaa-5246-43ea-b8da-37dc1d8b204b|aa75a0c1-a3ca-4caa-b212-18eb8602f021",
         "shorting_items|84300000|56800000|22edbdaa-5246-43ea-b8da-37dc1d8b204b|aa75a0c1-a3ca-4caa-b212-18eb8602f021",
         "tracks_crossing|96620000|56850000|2d2ae24a-c51a-4b18-b64c-ad1501c5f15e|8b3bbc2d-6207-4b79-91cd-b7c807eeee5c"
       ],
